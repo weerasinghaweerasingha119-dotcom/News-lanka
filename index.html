@@ -1,0 +1,132 @@
+font-size: 0.75rem;
+        font-weight: bold;
+        z-index: 5;
+      }
+      
+      .stats {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 48px;
+        color: #fbcfe8;
+        margin-bottom: 32px;
+      }
+      
+      .stat-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      
+      .stat-emoji {
+        font-size: 1.5rem;
+      }
+      
+      .stat-text {
+        font-size: 1.125rem;
+        font-weight: 600;
+      }
+      
+      .play-btn {
+        width: 100%;
+        max-width: 448px;
+        background: linear-gradient(to right, #ec4899, #ef4444);
+        color: white;
+        font-size: 1.5rem;
+        font-weight: bold;
+        padding: 20px 32px;
+        border: none;
+        border-radius: 9999px;
+        box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        transition: all 0.3s;
+        margin: 0 auto;
+      }
+      
+      .play-btn:hover {
+        background: linear-gradient(to right, #db2777, #dc2626);
+        transform: scale(1.05);
+      }
+      
+      .btn-icon {
+        width: 32px;
+        height: 32px;
+      }
+      
+      .bounce {
+        animation: bounce 1s infinite;
+      }
+      
+      .tagline {
+        margin-top: 24px;
+        color: #fbcfe8;
+        font-size: 1.125rem;
+        font-weight: 500;
+        animation: pulse 2s infinite;
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+      }
+      
+      @keyframes bounce {
+        0%, 100% { transform: translateY(-25%); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+        50% { transform: translateY(0); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+      }
+      
+      @media (max-width: 768px) {
+        h1 { font-size: 2.25rem; }
+        .play-button { width: 72px; height: 72px; }
+        .play-icon { width: 36px; height: 36px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>🔥 අළුත් විඩියොව පහලින් බලන්න 👇</h1>
+      
+      <div class="video-wrapper" onclick="handleVideoClick()">
+        <div class="video-thumbnail">
+          <div class="video-overlay"></div>
+          
+          <div class="play-button">
+            <svg class="play-icon" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+          </div>
+          
+          <div class="duration-badge">15:23</div>
+          <div class="hd-badge">HD</div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-item">
+          <span class="stat-emoji">👁️</span>
+          <span class="stat-text">1.2M views</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-emoji">❤️</span>
+          <span class="stat-text">45K likes</span>
+        </div>
+      </div>
+      
+      <button class="play-btn" onclick="handleButtonClick()">
+        <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M8 5v14l11-7z" />
+        </svg>
+        <span>Video Play</span>
+        <span class="bounce">▶️</span>
+      </button>
+
+      <p class="tagline">
+        ✨ සම්පුර්න විඩියොව නැරඹීමට රැදි සිටින්න ස්තුති ✨
+      </p>
+    </div>
+  </body>
+</html>
